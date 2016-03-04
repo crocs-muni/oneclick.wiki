@@ -38,9 +38,9 @@ Third party libraries used in project, dependency on EACirc project.
 ## Authors and licence
 The framework is developed at the [Centre for Research on Cryptography and Security](http://www.fi.muni.cz/research/crocs/), [Masaryk University](http://www.muni.cz/), Brno, Czech Republic. It's licensed under MIT licence, see the file in the repository root. The project uses some third party code, licence details for these parts can be found in the LicenceReadMe file in the repository root.
 
-* ** Petr Švenda **  
+* **Petr Švenda**  
   2014-now (Project lead)
-* **Ľubomír Obrátil **  
+* **Ľubomír Obrátil**  
   2014-now (Development)
 
 For the contributors to EACirc Framework see [here](https://github.com/crocs-muni/eacirc/wiki#authors-and-licence).

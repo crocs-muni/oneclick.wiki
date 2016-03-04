@@ -41,4 +41,4 @@ The framework is developed at the [Centre for Research on Cryptography and Secur
 * **Ľubomír Obrátil**  
   2014-now (Oneclick development)
 
-For the contributors to EACirc Framework see [https://github.com/crocs-muni/eacirc/wiki#authors-and-licence](here).
+For the contributors to EACirc Framework see [crocs-muni/eacirc/wiki#authors-and-licence](here).

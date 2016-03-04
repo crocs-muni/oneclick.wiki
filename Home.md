@@ -1,4 +1,4 @@
-Oneclick is supporting tool used to automate some of the workload when using [EACirc Framework](https://github.com/crocs-muni/EACirc/wiki). 
+Oneclick is supporting tool used to automate some of the workload when using [EACirc Framework](https://github.com/crocs-muni/EACirc/wiki). Usually EACirs have to be executed in many different configurations and each configuration multiple times. After execution, the results from each workunit have to be processed into bigger picture. Doing this process by hand is time consuming and prone to errors. In answer to this, Oneclick was developed. Aim of this project is to do this work instead of researchers so that they can spend their time with researching things, not Bash scripts.
 
 Currently Oneclick allows user to:
 * Generate multiple different configuration files for EACirc based on simple rules.

@@ -38,31 +38,7 @@ Third party libraries used in project, dependency on EACirc project.
 ## Authors and licence
 The framework is developed at the [Centre for Research on Cryptography and Security](http://www.fi.muni.cz/research/crocs/), [Masaryk University](http://www.muni.cz/), Brno, Czech Republic. It's licensed under MIT licence, see the file in the repository root. The project uses some third party code, licence details for these parts can be found in the LicenceReadMe file in the repository root.
 
-* **Michal Hajas**  
-  2015-now (Java bytecode simulator)
-* **Karel Kubíček**  
-  2014-now (TEA)
-* **Jiří Novotný**  
-  2014-now (build system, CUDA core implementation)
 * **Ľubomír Obrátil**  
   2014-now (Oneclick development)
-* **Zdenek Říha**  
-  2013-now (Java bytecode emulator)
-* **Marek Sýs**  
-  2013-now (project concept, results interpretation)
-* **Petr Švenda**  
-  2008-now (project lead, initial implementation)
-* **Martin Ukrop**  
-  2012-now (framework, CAESAR, polynomial backend)
 
-Former:
-* **Milan Čermák**  
-  2012-now (initial CUDA implementation)
-* **Ondrej Dubovec**  
-  2011-2012 (SHA-3 candidates testing)
-* **Dušan Klinec**  
-  2014-2014 (polynomial backend)
-* **Matěj Prišťák**  
-  2011-2012 (object model and refactoring, batch mode for BOINC via XML, eStream candidates testing)
-* **Tobiáš Smolka**  
-  2011-2012 (BOINC related support)
+For the contributors to EACirc Framework see [https://github.com/crocs-muni/eacirc/wiki#authors-and-licence](here).

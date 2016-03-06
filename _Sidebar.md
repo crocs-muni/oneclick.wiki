@@ -8,7 +8,7 @@
 [Oneclick settings](Configuration-file-options)  
 [Work creation](Creating-workunits-on-BOINC)  
 [Results download](Downloading-results-from-BOINC)  
-[Postprocessing](Result-processing)  
+[Postprocessing](Results-processing)  
 
 --
 [Output and logs](Output-files-and-logs)  

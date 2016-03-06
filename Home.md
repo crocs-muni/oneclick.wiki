@@ -28,7 +28,7 @@ How to process results and interpret them, described post-processors.
 
 * **[Output files and logs](Output-files-and-logs)**  
 Described output files and their location and how to change default directories.
-* **[Adding Oneclick compoments](Adding-Oneclick-compoments)**  
+* **[Adding Oneclick components](Adding-Oneclick-components)**  
 How to add or modify Oneclick code.
 * **[Oneclick@Centaur](Oneclick@Centaur)**  
 Result processing directly at server. No need for downloading.

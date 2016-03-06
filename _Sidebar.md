@@ -1,7 +1,7 @@
 --
 [Building notes](Building-Oneclick)  
-[Prerequisites](Prerequisites)  
-[Running instructions](Running-Oneclick) 
+[Running Prerequisites](Prerequisites)  
+[Running notes](Running-notes) 
 
 -- 
 [File generation](Configuration-files-and-scripts-generation)  

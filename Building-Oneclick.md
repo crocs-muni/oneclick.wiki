@@ -1,32 +1,21 @@
-Note: It is recommended to build Oneclick using EACirc build system based on CMake. For more details, see [EACirc building notes](Building-EACirc)
+Building Oneclick using CMake is pretty straightforward. You will need at least CMake-3.4.0 and compiler with c++11 support implemented (e.g. at least gcc-4.9 or MSVC2013).
 
-_Note: instructions bellow are no longer in use, project files are no longer part of the repo. Use cmake._
+## Building example (Unix Makefile generator)
+_Prerequisities:_
+* gcc-4.9
+* cmake-3.4.0  
+  
+_Build steps:_  
+* Set source and building directory in cmake-gui. In _CMAKE_BUILD_TYPE_ you can specify Debug, Release, RelWithDebInfo or MinSizeRel. If you intend to run Oneclick on other machine without building again, check _STATIC_BUILD_ option.  
+* Click Configure and then Generate.  
+* Navigate to previously set build directory and use `make` to build binary
 
-## Windows
-(Tested on Windows 7) You can use either Microsoft Visual Studio 2013 or QtCreator 5.4 with GCC 4.9 or higher. Project files are present in repository, you can just load them into IDE and build project.
+You can then try running Oneclick using following commands:
 
-## Linux
-(Tested on Ubuntu 14.04) Use Qt Creator 3.0.1 (part of Qt 5.2.1) with GCC 4.9 or higher. Loading files and compiling is sufficient.
+    cd run
+    ./oneclick
 
-### (Ubuntu) gcc installation  
-If you don't have previous version of gcc installed or you don't need to use it anymore, use these commands to get latest version:
+If you did everything right, Oneclick should start and immediately end with error and write its usage. For more instructions on how to correctly run the binary, refer to this [page](Running-Oneclick). CMake can be used to generate project files for variety of IDEs.
 
-    sudo add-apt-repository ppa:ubuntu-toolchain-r/test
-    sudo apt-get update
-    sudo apt-get install gcc g++
+_Note: If you have installed QtCreator you can create Qt project directly from CMakeLists.txt instead of running CMake. Set running directory of this project to directory oneclick/run._
 
-If you already have older gcc (let's say 4.8) and you want to keep using it for other projects use these commands:
-
-    sudo add-apt-repository ppa:ubuntu-toolchain-r/test
-    sudo apt-get update
-    sudo apt-get install gcc-4.9 g++-4.9
-    sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-4.9 60 --slave /usr/bin/g++ g++ /usr/bin/g++-4.9
-    sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-4.8 60 --slave /usr/bin/g++ g++ /usr/bin/g++-4.8
-
-Now you can set default compiler with:
-
-    sudo update-alternatives --config gcc
-
-_Notes:  
-You should change your working directory to Oneclick/exec for debugging otherwise application will look for files in wrong directories.  
-If you plan to use application for result processing, build application in Release mode, otherwise std::regex library is horibly slow (at least in Visual Studio)._

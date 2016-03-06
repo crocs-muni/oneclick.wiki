@@ -4,7 +4,7 @@
 [Running instructions](Running-Oneclick) 
 
 -- 
-[File generation](Configuration-files-and-script-generation)  
+[File generation](Configuration-files-and-scripts-generation)  
 [Oneclick settings](Configuration-file-options)  
 [Work creation](Creating-workunits-on-BOINC)  
 [Results download](Downloading-results-from-BOINC)  

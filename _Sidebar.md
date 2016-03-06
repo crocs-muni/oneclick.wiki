@@ -1,6 +1,6 @@
 --
 [Building notes](Building-Oneclick)  
-[Prerequisities](Prerequisities)  
+[Prerequisites](Prerequisites)  
 [Running instructions](Running-Oneclick) 
 
 -- 
